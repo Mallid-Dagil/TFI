@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{53754933-089E-4C74-9BAC-9E087D11F9EE}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DAL</RootNamespace>
+    <AssemblyName>DAL</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=9.0.0.10, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.9.0.10\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccesoDatos\BitacoraDAO.cs" />
+    <Compile Include="AccesoDatos\CopiaSeguridadDAO.cs" />
+    <Compile Include="AccesoDatos\DepartamentoDAO.cs" />
+    <Compile Include="AccesoDatos\DivisionDAO.cs" />
+    <Compile Include="AccesoDatos\FamiliaDAO.cs" />
+    <Compile Include="AccesoDatos\FamiliaPatenteDAO.cs" />
+    <Compile Include="AccesoDatos\PatenteDAO.cs" />
+    <Compile Include="AccesoDatos\SubdireccionDAO.cs" />
+    <Compile Include="AccesoDatos\UsuarioDAO.cs" />
+    <Compile Include="AccesoDatos\UsuarioFamiliaDAO.cs" />
+    <Compile Include="AccesoDatos\UsuarioPatenteDAO.cs" />
+    <Compile Include="BitacoraDAL.cs" />
+    <Compile Include="Conexion.cs" />
+    <Compile Include="CopiaSeguridadDAL.cs" />
+    <Compile Include="DepartamentoDAL.cs" />
+    <Compile Include="DivisionDAL.cs" />
+    <Compile Include="FamiliaDAL.cs" />
+    <Compile Include="FamiliaPatenteDAL.cs" />
+    <Compile Include="Mapeadores\BitacoraMaper.cs" />
+    <Compile Include="Mapeadores\DepartamentoMaper.cs" />
+    <Compile Include="Mapeadores\DivisionMaper.cs" />
+    <Compile Include="Mapeadores\FamiliaMaper.cs" />
+    <Compile Include="Mapeadores\FamiliaPatenteMaper.cs" />
+    <Compile Include="Mapeadores\PatenteMaper.cs" />
+    <Compile Include="Mapeadores\SubdireccionMaper.cs" />
+    <Compile Include="Mapeadores\UsuarioFamiliaMaper.cs" />
+    <Compile Include="Mapeadores\UsuarioMaper.cs" />
+    <Compile Include="Mapeadores\UsuarioPatenteMaper.cs" />
+    <Compile Include="PatenteDAL.cs" />
+    <Compile Include="PermisosDAL.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SubdireccionDAL.cs" />
+    <Compile Include="UsuarioDAL.cs" />
+    <Compile Include="UsuarioFamiliaDAL.cs" />
+    <Compile Include="UsuarioPatenteDAL.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BE\BE.csproj">
+      <Project>{4e05ea85-813e-4031-9ff1-798f71966f49}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

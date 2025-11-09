@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A5391936-F7AE-4D44-9713-30266BA3AAC0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TrabajoFinal</RootNamespace>
+    <AssemblyName>TrabajoFinal</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ayuda.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdministrarDepartamento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdministrarDepartamento.Designer.cs">
+      <DependentUpon>formAdministrarDepartamento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdministrarDireccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdministrarDireccion.Designer.cs">
+      <DependentUpon>formAdministrarDireccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdministrarDivision.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdministrarDivision.Designer.cs">
+      <DependentUpon>formAdministrarDivision.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdministrarPatenteFamilia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdministrarPatenteFamilia.Designer.cs">
+      <DependentUpon>formAdministrarPatenteFamilia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdministrarSubdireccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdministrarSubdireccion.Designer.cs">
+      <DependentUpon>formAdministrarSubdireccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formAdminUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formAdminUsuario.Designer.cs">
+      <DependentUpon>formAdminUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formBitacora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formBitacora.Designer.cs">
+      <DependentUpon>formBitacora.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formCambiarContra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formCambiarContra.Designer.cs">
+      <DependentUpon>formCambiarContra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formCopiaSeguridad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formCopiaSeguridad.Designer.cs">
+      <DependentUpon>formCopiaSeguridad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formGestionarFamilia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formGestionarFamilia.Designer.cs">
+      <DependentUpon>formGestionarFamilia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formGestionarPatente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formGestionarPatente.Designer.cs">
+      <DependentUpon>formGestionarPatente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formGestionarPatenteFamiliaUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formGestionarPatenteFamiliaUsuario.Designer.cs">
+      <DependentUpon>formGestionarPatenteFamiliaUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="formIniciarSesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formIniciarSesion.Designer.cs">
+      <DependentUpon>formIniciarSesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdministrarDepartamento.resx">
+      <DependentUpon>formAdministrarDepartamento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdministrarDireccion.resx">
+      <DependentUpon>formAdministrarDireccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdministrarDivision.resx">
+      <DependentUpon>formAdministrarDivision.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdministrarPatenteFamilia.resx">
+      <DependentUpon>formAdministrarPatenteFamilia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdministrarSubdireccion.resx">
+      <DependentUpon>formAdministrarSubdireccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formAdminUsuario.resx">
+      <DependentUpon>formAdminUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formBitacora.resx">
+      <DependentUpon>formBitacora.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formCambiarContra.resx">
+      <DependentUpon>formCambiarContra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formCopiaSeguridad.resx">
+      <DependentUpon>formCopiaSeguridad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formGestionarFamilia.resx">
+      <DependentUpon>formGestionarFamilia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formGestionarPatente.resx">
+      <DependentUpon>formGestionarPatente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formGestionarPatenteFamiliaUsuario.resx">
+      <DependentUpon>formGestionarPatenteFamiliaUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formIniciarSesion.resx">
+      <DependentUpon>formIniciarSesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BE\BE.csproj">
+      <Project>{4e05ea85-813e-4031-9ff1-798f71966f49}</Project>
+      <Name>BE</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BLL\BLL.csproj">
+      <Project>{6426508e-e5f9-45c8-b905-84c55c4867d0}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
